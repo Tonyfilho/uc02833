@@ -1,0 +1,62 @@
+.header {
+  min-height: 20vh;
+  width: 100%;
+  background-color: rgba(67, 67, 196, 0.852);
+  display: flex; /**inicia o conteiner Flex*/
+  align-items: center; /**centraliza no centro*/
+  padding: 0 20px;
+}
+
+.nav {
+  display: flex;
+  width: 100%;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.links {
+  display: flex;
+}
+
+.links a {
+  margin-right: 15px;
+  color: aliceblue;
+  text-decoration: none;
+}
+/* quando eu passar o mouse, quero mudar de cor */
+.links a:hover {
+  color: #171a23;
+}
+
+/* mobile */
+
+@media (max-width: 768px) {
+  .header {
+    padding: 0 10px;
+  }
+
+  .links {
+    margin-right: 10px;
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .header {
+    padding: 0 8px;
+  }
+  .nav {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .links {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .links a {
+    margin: 5px 0;
+   
+  }
+}

@@ -23,6 +23,7 @@ export class TagLista {
   minhaString2 = 'Eu sou um texto';
   minhaString3Falsa: any = 'Eu sou um texto';
   meuBoolean = true;
+  /***Objeto */
  aluno01: aluno = {id: 20, nome: "tony", telemovel: "918203784"}
 
   /**Array de string*/
