@@ -1,0 +1,47 @@
+<p>Esta é a tag Lista</p>
+<p>Temos 2 tipos:</p>
+<p>Lista Sem Ordem Statica</p>
+
+<ul>
+    <li>linha 01</li>
+    <li>linha 02</li>
+    <li>linha 03</li>
+</ul>
+
+
+<p>Lista Ordenada  Statica</p>
+
+<ol>
+    <li>linha 01</li>
+    <li>linha 02</li>
+    <li>linha 03</li>
+</ol>
+
+<!-- reenderizar valore no html -->
+ <p>Esta é a minha variavel {{ this.minhaString }} </p>
+
+<!-- Lista Dinaminca ou Não Statica  não ordenada-->
+ <p><strong>Minha lista não ordenada Dinaminca</strong></p>
+<ul>
+    <!-- Aqui começa o for -->
+     @for (item of this.minhaLista; track item) {         
+         <li> {{ item }}     </li>
+     }
+</ul>
+
+<ol>
+    @for (data of this.minhaListaJs; track $index) {
+
+        <li>{{ $index }},"" {{ data }}</li>
+
+    }
+</ol>
+
+
+<!-- meu objeto -->
+ <p>{{ this.aluno01.id }}</p>
+ <p>{{ this.aluno01.nome }}</p>
+ <p>{{ this.aluno01['telemovel'] }}</p>
+
+
+

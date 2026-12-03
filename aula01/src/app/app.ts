@@ -1,9 +1,13 @@
 import { Component, signal } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
+import { Header } from './header/header';
+import { Main } from './main/main';
+import { Footer } from './footer/footer';
+
 
 // um anotação é uma função especial
 @Component({
-  imports: [RouterOutlet],
+  imports: [RouterOutlet, Header, Main, Footer],
   selector: 'app-root',
   styleUrl: './app.css',
   templateUrl: './app.html',
