@@ -4,7 +4,8 @@
   background-color: rgba(67, 67, 196, 0.852);
   display: flex; /**inicia o conteiner Flex*/
   align-items: center; /**centraliza no centro*/
- justify-content: space-around;
+  justify-content: space-around;
+  /* padding: 0 20px; */
 }
 
 .nav {
@@ -57,6 +58,5 @@
 
   .links a {
     margin: 5px 0;
-   
   }
 }

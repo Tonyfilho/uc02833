@@ -1,0 +1,24 @@
+.main {
+    /* width: auto; */
+    width: 100% - 20px;
+    min-height: 80vh;
+    padding: 20px;
+  background: rgba(32, 32, 32, 0.08);
+}
+
+@media (max-width: 768px) {
+  .main {
+    /* padding: 10px; */
+    width: 100%;
+  }
+
+}
+
+@media(max-width:480px) {
+.main {
+    /* padding: 5px; */
+    text-align: center;
+    width: 100%;
+  }
+
+}
