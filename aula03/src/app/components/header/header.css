@@ -4,13 +4,13 @@
   background-color: rgba(67, 67, 196, 0.852);
   display: flex; /**inicia o conteiner Flex*/
   align-items: center; /**centraliza no centro*/
-  padding: 0 20px;
+ justify-content: space-around;
 }
 
 .nav {
   display: flex;
-  width: 100%;
-  justify-content: space-around;
+  width: 95%;
+  justify-content: space-between;
   align-items: center;
 }
 
